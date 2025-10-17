@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "351027227979",
+    "project_id": "tododlistapp-ce01c",
+    "storage_bucket": "tododlistapp-ce01c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351027227979:android:9530ec55aee25a436cccce",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9FiDe7mh_N07uNPdA1kBqIohPfebMgro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
